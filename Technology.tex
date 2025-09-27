@@ -1,0 +1,19 @@
+\chapter{Tecnologias}
+O desenvolvimento do jogo será feito totalmente em ferramentas proprietárias desenvolvidas especificamente para os jogos da DRV Stutios. O mecanismo de jogo usado será a DRV Engine em conjunto com Visual Studio para hardware exclusivamente de PC. Portes para demais plataformas podem vir acontecer com o tempo.
+
+\section{Sistema alvo}
+Inicialmente, o jogo será implementado para ser executado apenas em sistemas Windows. O testes serão feitos no Windows 11, mas nenhuma tecnologia especifica desse sistema é usado, podendo ser executado no Windows 10, 8 e 7 normalmente.
+
+\section{Hardware}
+Como requisito minimos para o jogo, temos uma placa de video com suporte a OpenGL 4.6 e 2 GB de RAM de video. Para os teste está sendo usado uma GTX 1050 com 1GB de RAM. Como processador para testes, usamos um Ryzen 7 de primeira geração, com 8 GB de ram DDR4. É possível sistemas com processadores mais frocos executem o jogo, mas não a garantias explicitas, devido a falta de hardware de teste. Toda via, segundo relaotorios da Steam, a maioria dos jogadores possuem hardware de melhor qualidade que o hardware usados para teste no desenvolvimento.
+
+\section{Ferramentas de desenvolvimento}
+Para o desenvolvimento do jogo, toda modelagem 3D será feita no software Blender e com a pintura de textura podendo ser feita no próprio Blender ou no software Krita. Para padronizar, usaremos o formato GLTF como formato de portabilidade entre o Blender e a game engine utilizada. Usar FBX ou outros formatos já se mostraram contra-produtivos devido seu formato proprietário. Internamente, os arquivos importados em GLTF serão convertidos para o formato interno da game engine, ideal para salvar materias mais complexos entre outros metadados.
+
+Para o desenvolvimento do jogo será usado o software DRV Engine, que está em desenvolvimento especificamente para o jogo em questão, e demais jogos do estúdio. O motor é codificado completamente em C++ e expões uma interface em C\# para o usuário do motor. Além de programar em c\#, o usuário também possuirá um sistema de shaders completo, para que possa através de nodes, gerar visuais complexos.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.5\textwidth]{Images/logo_engine.jpg}
+\caption{\label{fig:art} Logo da game engien utilidada}
+\end{figure}

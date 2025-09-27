@@ -1,0 +1,55 @@
+\documentclass[a4paper]{scrreprt}
+
+%% Language and font encodings
+\usepackage[brazil]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+
+%% Sets page size and margins
+\usepackage[a4paper,top=3cm,bottom=2cm,left=3cm,right=3cm,marginparwidth=1.75cm]{geometry}
+
+%% Useful packages
+\setlength{\marginparwidth}{2cm}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage[colorinlistoftodos]{todonotes}
+\usepackage[colorlinks=true, allcolors=blue]{hyperref}
+\usepackage{wrapfig}
+\usepackage{float}
+\usepackage{placeins}
+
+\title{Happy farm}
+\subtitle{Onde a realidade se rompe}
+\author{Vicente Cesar}
+\titlehead{\centering\includegraphics[width=6cm]{Images/capa.png}}
+
+
+\begin{document}
+\maketitle
+
+\null\vfill
+\noindent
+Game Design Document\\ 
+Version v1.1, Nov 2016\\
+Version v1.2, Dec 2017\\
+Version v1.3, Nov 2019\\
+Version v1.4, Mar 2020\\
+Copyright 2023-2024 - Vicente Cesar \#DRV Studios\\
+\newpage
+
+\begin{abstract}
+
+Elibeth é uma garota da cidade que teve que se mudar para o campo depois de perder os pais. Devido às dificuldades financeiras, se viu em uma situação em que sua única saída era se mudar para uma pequena fazenda que recebeu de herança dos seus falecidos pais e uma pequena cidade que se encontra em uma ilha distante do continente. Seus pais nunca haviam mencionado que possuíam aquela propriedade, porem o bem foi passado para a filha quando ambos morreram. A fazenda se encontra em um estado ruim, devido estar abandonada ao muitos anos, e Elibeth não conhece ninguém, tendo o desafio de restaurar a fazenda assim como explorar e conhecer o lugar. Porém, enquanto mais explora o local, mais estranhas e sombrias as coisas começam a ficar, e começa a entender os motivos pelos quais sua família abandonou aquela fazenda.
+
+\end{abstract}
+
+\tableofcontents
+
+% ______________________
+% chapters
+% ______________________
+\include{GameWorld}
+\include{Technology}
+\include{TeamAndCredits}
+
+\end{document}
